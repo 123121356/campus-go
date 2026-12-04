@@ -1,6 +1,6 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-03T07:48:12.746Z",
+ "updatedAt": "2026-12-04T08:02:02.430Z",
  "mode": "rule",
  "sources": {
   "dc": {
@@ -10,8 +10,8 @@
   },
   "google": {
    "ok": true,
-   "used": 8,
-   "note": "10개 중 8개 사용"
+   "used": 9,
+   "note": "10개 중 9개 사용"
   },
   "youtube": {
    "ok": false,
@@ -33,7 +33,39 @@
  "topics": [
   {
    "id": "t1",
-   "title": "홍서범",
+   "title": "반품",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '반품' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "days": 1
+  },
+  {
+   "id": "t2",
+   "title": "유수호",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '유수호' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "days": 1
+  },
+  {
+   "id": "t3",
+   "title": "단타",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 1000+)",
    "sources": [
@@ -41,31 +73,15 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '홍서범' 검색이 많이 늘었대요 🔎"
+    "요즘 '단타' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
    "days": 1
   },
   {
-   "id": "t2",
-   "title": "lg 전자 tv 매각",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 'lg 전자 tv 매각' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-03",
-   "days": 1
-  },
-  {
-   "id": "t3",
-   "title": "고속철도",
+   "id": "t4",
+   "title": "kma",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 100+)",
    "sources": [
@@ -73,47 +89,31 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '고속철도' 검색이 많이 늘었대요 🔎"
+    "요즘 'kma' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-03",
-   "days": 1
-  },
-  {
-   "id": "t4",
-   "title": "정용진",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '정용진' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
    "days": 1
   },
   {
    "id": "t5",
-   "title": "엔비디아 ceo 중국 ai",
+   "title": "오픈ai 매출",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
+   "summary": "구글 인기 검색어 (검색 100+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '엔비디아 ceo 중국 ai 반도체 우회 반입 시인 관련 최신 뉴스 알려줘' 검색이 많이 늘었대요 🔎"
+    "요즘 '오픈ai 매출' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
    "days": 1
   },
   {
    "id": "t6",
-   "title": "최형우",
+   "title": "lg전자",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -121,15 +121,15 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '최형우' 검색이 많이 늘었대요 🔎"
+    "요즘 'lg전자' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
    "days": 1
   },
   {
    "id": "t7",
-   "title": "아동수당",
+   "title": "번개",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
@@ -137,15 +137,15 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '아동수당' 검색이 많이 늘었대요 🔎"
+    "요즘 '번개' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
    "days": 1
   },
   {
    "id": "t8",
-   "title": "오정태",
+   "title": "하이마트",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 2000+)",
    "sources": [
@@ -153,10 +153,10 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '오정태' 검색이 많이 늘었대요 🔎"
+    "요즘 '하이마트' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
    "days": 1
   },
   {
@@ -174,8 +174,144 @@
     "취업 커뮤니티에서 요즘 '개발자' 얘기가 많아요."
    ],
    "firstSeen": "2026-11-06",
+   "lastSeen": "2026-12-04",
+   "days": 29
+  },
+  {
+   "id": "t1",
+   "title": "홍서범",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '홍서범' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-03",
-   "days": 28
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t2",
+   "title": "lg 전자 tv 매각",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'lg 전자 tv 매각' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-03",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t3",
+   "title": "고속철도",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '고속철도' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-03",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t4",
+   "title": "정용진",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '정용진' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-03",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t5",
+   "title": "엔비디아 ceo 중국 ai",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '엔비디아 ceo 중국 ai 반도체 우회 반입 시인 관련 최신 뉴스 알려줘' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-03",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t6",
+   "title": "최형우",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '최형우' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-03",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t7",
+   "title": "아동수당",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '아동수당' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-03",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t8",
+   "title": "오정태",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 2000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '오정태' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-03",
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t1",
@@ -185,7 +321,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'xrp' 검색이 많이 늘었대요 🔎"
    ],
@@ -202,7 +338,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '위장 결혼' 검색이 많이 늘었대요 🔎"
    ],
@@ -219,7 +355,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '오유진' 검색이 많이 늘었대요 🔎"
    ],
@@ -236,7 +372,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '이스라엘' 검색이 많이 늘었대요 🔎"
    ],
@@ -253,7 +389,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '임금피크제' 검색이 많이 늘었대요 🔎"
    ],
@@ -270,7 +406,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '한국전력공사' 검색이 많이 늘었대요 🔎"
    ],
@@ -287,7 +423,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '공휴일' 검색이 많이 늘었대요 🔎"
    ],
@@ -304,7 +440,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '철도망' 검색이 많이 늘었대요 🔎"
    ],
@@ -448,264 +584,18 @@
    "lastSeen": "2026-12-01",
    "days": 1,
    "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "dl이앤씨",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'dl이앤씨' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "닛케이 평균주가",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '닛케이 평균주가' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "지효",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '지효' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "서울특별시교육청",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '서울특별시교육청' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "남경주",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 5000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '남경주' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "귀금속",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '귀금속' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t7",
-   "title": "헌법재판소",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '헌법재판소' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t8",
-   "title": "갤럭시 s27",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 1000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '갤럭시 s27' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "국민연금공단",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '국민연금공단' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "deportivo de la",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'deportivo de la coruna vs fc barcelona standings' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "재혼 황후",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '재혼 황후' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "바둑",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '바둑' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "폐암",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '폐암' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "엘니뇨",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 1000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '엘니뇨' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t7",
-   "title": "อาร์เซนอล พบ แม",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'อาร์เซนอล พบ แมนซิตี' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
-   "days": 1,
-   "cooling": true
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-04T08:02:02.430Z",
+   "mode": "rule",
+   "topics": 9,
+   "ok": [
+    "dc",
+    "google"
+   ]
+  },
   {
    "at": "2026-12-03T07:48:12.746Z",
    "mode": "rule",
@@ -1052,15 +942,6 @@
    "at": "2026-11-13T06:55:42.409Z",
    "mode": "rule",
    "topics": 8,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-11-12T20:05:53.859Z",
-   "mode": "rule",
-   "topics": 9,
    "ok": [
     "dc",
     "google"
