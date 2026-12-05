@@ -1,6 +1,6 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-04T20:58:43.380Z",
+ "updatedAt": "2026-12-05T08:00:23.474Z",
  "mode": "rule",
  "sources": {
   "dc": {
@@ -33,7 +33,7 @@
  "topics": [
   {
    "id": "t1",
-   "title": "치어리더",
+   "title": "서울e 대 대구",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 2000+)",
    "sources": [
@@ -41,7 +41,7 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '치어리더' 검색이 많이 늘었대요 🔎"
+    "요즘 '서울e 대 대구' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
@@ -49,71 +49,7 @@
   },
   {
    "id": "t2",
-   "title": "아시안 게임",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 1000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '아시안 게임' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-05",
-   "days": 1
-  },
-  {
-   "id": "t3",
-   "title": "쇼트트랙",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '쇼트트랙' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-05",
-   "days": 1
-  },
-  {
-   "id": "t4",
-   "title": "보안",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '보안' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-05",
-   "days": 1
-  },
-  {
-   "id": "t5",
-   "title": "정찰위성",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '정찰위성' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-05",
-   "days": 1
-  },
-  {
-   "id": "t6",
-   "title": "바이에른 대 파더보른",
+   "title": "이서진",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 2000+)",
    "sources": [
@@ -121,31 +57,47 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '바이에른 대 파더보른' 검색이 많이 늘었대요 🔎"
+    "요즘 '이서진' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
    "days": 1
   },
   {
-   "id": "t7",
-   "title": "철도망",
+   "id": "t3",
+   "title": "억만장자",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 1000+)",
+   "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '철도망' 검색이 많이 늘었대요 🔎"
+    "요즘 '억만장자' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-02",
+   "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
-   "days": 2
+   "days": 1
   },
   {
-   "id": "t8",
-   "title": "전북 현대 모터스 fc",
+   "id": "t4",
+   "title": "김보민",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '김보민' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1
+  },
+  {
+   "id": "t5",
+   "title": "은행원",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -153,7 +105,55 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '전북 현대 모터스 fc' 검색이 많이 늘었대요 🔎"
+    "요즘 '은행원' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1
+  },
+  {
+   "id": "t6",
+   "title": "대한민국 과학기술정보통신부",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '대한민국 과학기술정보통신부' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1
+  },
+  {
+   "id": "t7",
+   "title": "사관학교",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '사관학교' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1
+  },
+  {
+   "id": "t8",
+   "title": "강부자",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '강부자' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
@@ -179,13 +179,149 @@
   },
   {
    "id": "t1",
-   "title": "반품",
+   "title": "치어리더",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 2000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '치어리더' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t2",
+   "title": "아시안 게임",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '아시안 게임' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t3",
+   "title": "쇼트트랙",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '쇼트트랙' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t4",
+   "title": "보안",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '보안' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t5",
+   "title": "정찰위성",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
     "google"
    ],
    "heat": 2,
+   "lines": [
+    "요즘 '정찰위성' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t6",
+   "title": "바이에른 대 파더보른",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 2000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '바이에른 대 파더보른' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t7",
+   "title": "철도망",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '철도망' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-05",
+   "days": 2,
+   "cooling": true
+  },
+  {
+   "id": "t8",
+   "title": "전북 현대 모터스 fc",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '전북 현대 모터스 fc' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t1",
+   "title": "반품",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 1,
    "lines": [
     "요즘 '반품' 검색이 많이 늘었대요 🔎"
    ],
@@ -202,7 +338,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '유수호' 검색이 많이 늘었대요 🔎"
    ],
@@ -219,7 +355,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '단타' 검색이 많이 늘었대요 🔎"
    ],
@@ -236,7 +372,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'kma' 검색이 많이 늘었대요 🔎"
    ],
@@ -253,7 +389,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '오픈ai 매출' 검색이 많이 늘었대요 🔎"
    ],
@@ -270,7 +406,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'lg전자' 검색이 많이 늘었대요 🔎"
    ],
@@ -287,7 +423,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '번개' 검색이 많이 늘었대요 🔎"
    ],
@@ -304,7 +440,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '하이마트' 검색이 많이 늘었대요 🔎"
    ],
@@ -570,6 +706,15 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-05T08:00:23.474Z",
+   "mode": "rule",
+   "topics": 9,
+   "ok": [
+    "dc",
+    "google"
+   ]
+  },
   {
    "at": "2026-12-04T20:58:43.380Z",
    "mode": "rule",
@@ -914,15 +1059,6 @@
   },
   {
    "at": "2026-11-14T06:42:08.072Z",
-   "mode": "rule",
-   "topics": 9,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-11-13T19:50:59.713Z",
    "mode": "rule",
    "topics": 9,
    "ok": [
