@@ -1,6 +1,6 @@
 {
  "source": "강원대학교 홈페이지 공지사항 (www.kangwon.ac.kr)",
- "fetchedAt": "2026-12-05T02:48:35.990Z",
+ "fetchedAt": "2026-12-06T02:09:08.524Z",
  "labels": {
   "general": "일반공지",
   "academic": "학사공지",
@@ -74,6 +74,28 @@
    },
    {
     "board": "general",
+    "id": "11718",
+    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
+    "title": "2026학년도 &#034;좋은 수업 에세이&#034; 공모전 공모 알림",
+    "date": "2026.12.02",
+    "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11718",
+    "by": "",
+    "body": "",
+    "tel": "0336403024",
+    "summary": "2026학년도 &#034;좋은 수업 에세이&#034; 공모전 공모 알림",
+    "deadline": null,
+    "target": null,
+    "keywords": [
+     "2026학년도",
+     "&#034;좋은",
+     "수업",
+     "에세이&#034;",
+     "공모전",
+     "공모"
+    ]
+   },
+   {
+    "board": "general",
     "id": "11716",
     "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
     "title": "후원의집 「태능감자탕 춘천석사점」 신규 오픈 기념 할인 이벤트 알림",
@@ -136,6 +158,28 @@
      "Microsoft",
      "AWS",
      "Oracle"
+    ]
+   },
+   {
+    "board": "general",
+    "id": "11707",
+    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
+    "title": "[특강] 2026 강릉자유전공학부 진로설계 특강시리즈(12월)",
+    "date": "2026.11.30",
+    "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11707",
+    "by": "",
+    "body": "■ 일시: 2026.12.7.(월) 11:00~ ■ 장소: 교육지원센터 222호 ■ 강사: 홍준화 주무관(강원대학교) ■ 강릉캠퍼스 학생들 모두 참여 가능합니다. (QR로 참여신청하세요~) ■ 문의: 자유전공학부 차유란(640-2551) 목록으로 열람하신 페이지에 대해 만족하십니까? radio_button_unchecked radio_button_checked 매우만족 radio_button_unchecked radio_button_checked 만족 radio_button_unchecked radio_button_checked 보통 radio_button_unchecked radio_button_checked 불만족 radio_button_unchecked radio_button_checked 매우불만족 기타 의견 등록하기 수정 삭제 대학정보공시 개인정보처리방침 이메일무단수집거부 교내 사이트 KNU 기념품 쇼핑몰 KNU-큐브 & 메이커스페이스 강원대학교 교수회 강원대학교 교원양성지원센터 강원대학교 교육과정 강원대학교 발전기금재단 강원대학교병원 강원대학교신문방송사 강원문화연구소 강원종합기술연구원 강원창업보육센터 공동실험실습관 공동실험실습관(삼척) 공자학원 춘천공학교육혁신센터 과학영재교육원 교원초빙 교양교육원 교육연구소 교육연수원 교수학습개발원 국제교류처 국제농촌개발협력사업단 글쓰기센터 농업생명과학연구원 농촌사회교육원 다전공 홈페이지 ",
+    "tel": "0336402551",
+    "summary": "■ 일시: 2026.12.7.(월) 11:00~ ■ 장소: 교육지원센터 222호 ■ 강사: 홍준화 주무관(강원대학교) ■ 강릉캠퍼스 학생들 모두 참여 가능합니다. (QR로 참여신청하세요~) ■ 문의: 자유전공학부 차유란(640-2551) 목록으로 열람하신 페이지에 대해 만족하십니까? r",
+    "deadline": null,
+    "target": null,
+    "keywords": [
+     "특강",
+     "2026",
+     "강릉자유전공학부",
+     "진로설계",
+     "특강시리즈",
+     "12월"
     ]
    },
    {
@@ -291,7 +335,7 @@
    {
     "board": "general",
     "id": "11697",
-    "campus": "ALL",
+    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
     "title": "[교양교육원] 2026학년도 제12회 우수 글쓰기 공모전 시상식 개최",
     "date": "2026.11.26",
     "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11697",
@@ -396,50 +440,6 @@
      "요구조사",
      "안내",
      "삼척캠퍼스"
-    ]
-   },
-   {
-    "board": "general",
-    "id": "11691",
-    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL",
-    "title": "[교수학습개발원] 2027학년도 교수프로그램 요구조사 안내(춘천캠퍼스)",
-    "date": "2026.11.25",
-    "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11691",
-    "by": "",
-    "body": "안녕하세요. 강원대학교 교수학습개발원입니다. 교수학습개발원에서는 교수님들의 교육 현장에 필요한 지원 사항을 파악하고, 이를 2027학년도 교수지원 프로그램 개발 및 운영에 반영하고자 요구조사를 실시합니다. 교수님들의 소중한 의견이 보다 실효성 있는 교수지원 프로그램을 마련하는 데 기초자료로 활용될 예정이오니, 바쁘시더라도 많은 관심과 참여 부탁드립니다. -조사대상: 강원대학교 춘천캠퍼스 재직 교원 -조사기간: 2026. 11. 24.(화) ~ 12. 4.(금) -조사내용: 교수지원 프로그램에 대한 요구 및 개선 의견 등 -참여방법: 링크 접속/포스터 내 QR코드를 통한 온라인 설문 참여 - 설문링크: https://moaform.com/q/bUR2X6 감사합니다. 강원대학교 교수학습개발원 *관련문의: 033-250-7382 목록으로 열람하신 페이지에 대해 만족하십니까? radio_button_unchecked radio_button_checked 매우만족 radio_button_unchecked radio_button_checked 만족 radio_button_unchecked radio_button_checked 보통 radio_button_unchecked radio_button_checked 불만족 radio_button_unchecked radio_button_checked 매우불만족 기타 의견 등록하기 수정 삭제 대학정보공시",
-    "tel": "0332507382",
-    "summary": "안녕하세요. 강원대학교 교수학습개발원입니다. 교수학습개발원에서는 교수님들의 교육 현장에 필요한 지원 사항을 파악하고, 이를 2027학년도 교수지원 프로그램 개발 및 운영에 반영하고자 요구조사를 실시합니다. 교수님들의 소중한 의견이 보다 실효성 있는 교수지원 프로그램을 마련하는 데 기초자",
-    "deadline": "2026-12-04",
-    "target": null,
-    "keywords": [
-     "교수학습개발원",
-     "2027학년도",
-     "교수프로그램",
-     "요구조사",
-     "안내",
-     "춘천캠퍼스"
-    ]
-   },
-   {
-    "board": "general",
-    "id": "11690",
-    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
-    "title": "2027년 서부공감 위피스쿨 18기 대학생 멘토 모집 홍보",
-    "date": "2026.11.25",
-    "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11690",
-    "by": "",
-    "body": "- 모집기한 : 2026. 11. 23.(월) ~ 12. 11.(금) 23:59 - 모집대상 : 재학생 및 휴학생(졸업예정 및 유예자 등 지원 제한) - 모집인원 : 8명 - 신청방법 : komea 홈페이지(komea.org)내 \"참여하기 -> 지원하기\" * \"서부공감 위피스쿨 18기\" 대학생 멘토 지원서 다운로드 후 작성 -> 협회 홈페이지 \"지원하기\" -> 지원업로드 -> 제출 - 활동혜택 : 장학금 150만원(활동 수료시) - 면접심사 : 2026.12.17.(목), 시간 및 장소 추후 공지 - 세부내용 : 멘토 모집요강 참조 붙임 : 1. 서부공감 위피스쿨 18기 메토 모집요강 및 지원서 안내 1부. 2. 서부공감 위피스쿨 18기 모집 포스터 1부.",
-    "tel": "0260852022",
-    "summary": "- 모집기한 : 2026. 11. 23.(월) ~ 12. 11.(금) 23:59 - 모집대상 : 재학생 및 휴학생(졸업예정 및 유예자 등 지원 제한) - 모집인원 : 8명 - 신청방법 : komea 홈페이지(komea.org)내 \"참여하기 -> 지원하기\" * \"서부공감 위피스쿨 18기\"",
-    "deadline": "2026-11-23",
-    "target": null,
-    "keywords": [
-     "2027년",
-     "서부공감",
-     "위피스쿨",
-     "18기",
-     "대학생",
-     "멘토"
     ]
    }
   ],
