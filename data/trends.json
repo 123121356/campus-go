@@ -1,6 +1,6 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-09T11:40:43.969Z",
+ "updatedAt": "2026-12-10T03:19:02.918Z",
  "mode": "rule",
  "sources": {
   "dc": {
@@ -10,8 +10,8 @@
   },
   "google": {
    "ok": true,
-   "used": 8,
-   "note": "10개 중 8개 사용"
+   "used": 9,
+   "note": "10개 중 9개 사용"
   },
   "youtube": {
    "ok": false,
@@ -33,71 +33,23 @@
  "topics": [
   {
    "id": "t1",
-   "title": "반도체 슈퍼사이클",
+   "title": "홍창기 기아",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
+   "summary": "구글 인기 검색어 (검색 10000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '반도체 슈퍼사이클' 검색이 많이 늘었대요 🔎"
+    "요즘 '홍창기 기아' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
    "days": 1
   },
   {
    "id": "t2",
-   "title": "icc cwc qualifi",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 'icc cwc qualifiers playoff' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1
-  },
-  {
-   "id": "t3",
-   "title": "래미안원베일리",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '래미안원베일리' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1
-  },
-  {
-   "id": "t4",
-   "title": "왕 즈이",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '왕 즈이' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1
-  },
-  {
-   "id": "t5",
-   "title": "아리엘 후라도",
+   "title": "핫픽스",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -105,15 +57,31 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '아리엘 후라도' 검색이 많이 늘었대요 🔎"
+    "요즘 '핫픽스' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
    "days": 1
   },
   {
-   "id": "t6",
-   "title": "치이카와 맥도날드",
+   "id": "t3",
+   "title": "진종오",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '진종오' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "days": 1
+  },
+  {
+   "id": "t4",
+   "title": "젠틀몬스터",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 100+)",
    "sources": [
@@ -121,15 +89,47 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '치이카와 맥도날드' 검색이 많이 늘었대요 🔎"
+    "요즘 '젠틀몬스터' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "days": 1
+  },
+  {
+   "id": "t5",
+   "title": "제네시스 g90",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '제네시스 g90' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "days": 1
+  },
+  {
+   "id": "t6",
+   "title": "박중훈",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '박중훈' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
    "days": 1
   },
   {
    "id": "t7",
-   "title": "할인",
+   "title": "tvn",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 2000+)",
    "sources": [
@@ -137,26 +137,26 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '할인' 검색이 많이 늘었대요 🔎"
+    "요즘 'tvn' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
    "days": 1
   },
   {
    "id": "t8",
-   "title": "김정근",
+   "title": "전용기",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
+   "summary": "구글 인기 검색어 (검색 5000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '김정근' 검색이 많이 늘었대요 🔎"
+    "요즘 '전용기' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
    "days": 1
   },
   {
@@ -174,8 +174,144 @@
     "취업 커뮤니티에서 요즘 '개발자' 얘기가 많아요."
    ],
    "firstSeen": "2026-11-06",
+   "lastSeen": "2026-12-10",
+   "days": 35
+  },
+  {
+   "id": "t1",
+   "title": "반도체 슈퍼사이클",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '반도체 슈퍼사이클' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-09",
-   "days": 34
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t2",
+   "title": "icc cwc qualifi",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'icc cwc qualifiers playoff' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t3",
+   "title": "래미안원베일리",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '래미안원베일리' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t4",
+   "title": "왕 즈이",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '왕 즈이' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t5",
+   "title": "아리엘 후라도",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '아리엘 후라도' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t6",
+   "title": "치이카와 맥도날드",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '치이카와 맥도날드' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t7",
+   "title": "할인",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 2000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '할인' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t8",
+   "title": "김정근",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '김정근' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09",
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t1",
@@ -185,7 +321,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'al-gharafa vs al-nassr' 검색이 많이 늘었대요 🔎"
    ],
@@ -202,7 +338,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'fomc' 검색이 많이 늘었대요 🔎"
    ],
@@ -219,7 +355,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '닥터둠' 검색이 많이 늘었대요 🔎"
    ],
@@ -236,7 +372,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '알가라파 대 알나스르' 검색이 많이 늘었대요 🔎"
    ],
@@ -253,7 +389,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '교통' 검색이 많이 늘었대요 🔎"
    ],
@@ -270,7 +406,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '장현성' 검색이 많이 늘었대요 🔎"
    ],
@@ -287,7 +423,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '기내식' 검색이 많이 늘었대요 🔎"
    ],
@@ -304,7 +440,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '공무원시험' 검색이 많이 늘었대요 🔎"
    ],
@@ -567,145 +703,18 @@
    "lastSeen": "2026-12-07",
    "days": 1,
    "cooling": true
-  },
-  {
-   "id": "t8",
-   "title": "모두 의 ai",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '모두 의 ai' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "아틀레티코 대 레알 베티스",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 5000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '아틀레티코 대 레알 베티스' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "athletic bilbao",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'athletic bilbao vs real madrid standings' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "유벤투스 대 우디네세",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '유벤투스 대 우디네세' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "축구중계",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '축구중계' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-07",
-   "days": 2,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "spurs vs arsena",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'spurs vs arsenal' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "토트넘 대 아스널",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 20000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '토트넘 대 아스널' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t7",
-   "title": "아무르 표범",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '아무르 표범' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "days": 1,
-   "cooling": true
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-10T03:19:02.918Z",
+   "mode": "rule",
+   "topics": 9,
+   "ok": [
+    "dc",
+    "google"
+   ]
+  },
   {
    "at": "2026-12-09T11:40:43.969Z",
    "mode": "rule",
@@ -1050,15 +1059,6 @@
   },
   {
    "at": "2026-11-17T21:03:50.100Z",
-   "mode": "rule",
-   "topics": 9,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-11-17T08:06:06.163Z",
    "mode": "rule",
    "topics": 9,
    "ok": [
