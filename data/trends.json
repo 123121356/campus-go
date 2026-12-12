@@ -1,12 +1,12 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-11T15:22:43.002Z",
+ "updatedAt": "2026-12-12T09:44:46.583Z",
  "mode": "rule",
  "sources": {
   "dc": {
    "ok": true,
-   "used": 88,
-   "note": "취업·진로 이슈 p1: 45개 중 40개 사용 · 프로그래밍 p1: 50개 중 48개 사용"
+   "used": 87,
+   "note": "취업·진로 이슈 p1: 45개 중 40개 사용 · 프로그래밍 p1: 50개 중 47개 사용"
   },
   "google": {
    "ok": true,
@@ -33,15 +33,15 @@
  "topics": [
   {
    "id": "t1",
-   "title": "윤혜진",
+   "title": "박현호",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
+   "summary": "구글 인기 검색어 (검색 2000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '윤혜진' 검색이 많이 늘었대요 🔎"
+    "요즘 '박현호' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
@@ -49,15 +49,15 @@
   },
   {
    "id": "t2",
-   "title": "펍지 이스포츠",
+   "title": "풀무원",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
+   "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '펍지 이스포츠' 검색이 많이 늘었대요 🔎"
+    "요즘 '풀무원' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
@@ -65,23 +65,7 @@
   },
   {
    "id": "t3",
-   "title": "김금희",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '김금희' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "days": 1
-  },
-  {
-   "id": "t4",
-   "title": "경유",
+   "title": "프랑스",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 100+)",
    "sources": [
@@ -89,7 +73,23 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '경유' 검색이 많이 늘었대요 🔎"
+    "요즘 '프랑스' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "days": 1
+  },
+  {
+   "id": "t4",
+   "title": "이지호",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '이지호' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
@@ -97,7 +97,7 @@
   },
   {
    "id": "t5",
-   "title": "구속",
+   "title": "인벤",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -105,7 +105,7 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '구속' 검색이 많이 늘었대요 🔎"
+    "요즘 '인벤' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
@@ -113,15 +113,15 @@
   },
   {
    "id": "t6",
-   "title": "전화",
+   "title": "광주",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
+   "summary": "구글 인기 검색어 (검색 100+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '전화' 검색이 많이 늘었대요 🔎"
+    "요즘 '광주' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
@@ -129,15 +129,15 @@
   },
   {
    "id": "t7",
-   "title": "유홍준",
+   "title": "넥슨",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
+   "summary": "구글 인기 검색어 (검색 1000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '유홍준' 검색이 많이 늘었대요 🔎"
+    "요즘 '넥슨' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
@@ -145,15 +145,15 @@
   },
   {
    "id": "t8",
-   "title": "개고기",
+   "title": "재정",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
+   "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '개고기' 검색이 많이 늘었대요 🔎"
+    "요즘 '재정' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
@@ -179,13 +179,149 @@
   },
   {
    "id": "t1",
-   "title": "vix",
+   "title": "윤혜진",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
     "google"
    ],
    "heat": 2,
+   "lines": [
+    "요즘 '윤혜진' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t2",
+   "title": "펍지 이스포츠",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '펍지 이스포츠' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t3",
+   "title": "김금희",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '김금희' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t4",
+   "title": "경유",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '경유' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t5",
+   "title": "구속",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '구속' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t6",
+   "title": "전화",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 2000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '전화' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t7",
+   "title": "유홍준",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '유홍준' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t8",
+   "title": "개고기",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 2000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '개고기' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t1",
+   "title": "vix",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 1,
    "lines": [
     "요즘 'vix' 검색이 많이 늘었대요 🔎"
    ],
@@ -202,7 +338,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '어벤져스: 둠스데이' 검색이 많이 늘었대요 🔎"
    ],
@@ -219,7 +355,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '서장훈의 이웃집 백만장자' 검색이 많이 늘었대요 🔎"
    ],
@@ -236,7 +372,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '연차' 검색이 많이 늘었대요 🔎"
    ],
@@ -253,7 +389,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '레스터 시티 대 셰필드 웬즈데이' 검색이 많이 늘었대요 🔎"
    ],
@@ -270,7 +406,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '고려아연' 검색이 많이 늘었대요 🔎"
    ],
@@ -287,7 +423,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'milan vs sunderland' 검색이 많이 늘었대요 🔎"
    ],
@@ -304,7 +440,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '하이브' 검색이 많이 늘었대요 🔎"
    ],
@@ -567,145 +703,18 @@
    "lastSeen": "2026-12-09",
    "days": 1,
    "cooling": true
-  },
-  {
-   "id": "t8",
-   "title": "김정근",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '김정근' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "al-gharafa vs a",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'al-gharafa vs al-nassr' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "fomc",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'fomc' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "닥터둠",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '닥터둠' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "알가라파 대 알나스르",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '알가라파 대 알나스르' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "교통",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '교통' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "장현성",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '장현성' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t7",
-   "title": "기내식",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '기내식' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
-   "days": 1,
-   "cooling": true
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-12T09:44:46.583Z",
+   "mode": "rule",
+   "topics": 9,
+   "ok": [
+    "dc",
+    "google"
+   ]
+  },
   {
    "at": "2026-12-11T15:22:43.002Z",
    "mode": "rule",
@@ -1050,15 +1059,6 @@
   },
   {
    "at": "2026-11-19T07:37:56.828Z",
-   "mode": "rule",
-   "topics": 9,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-11-18T20:40:35.705Z",
    "mode": "rule",
    "topics": 9,
    "ok": [
