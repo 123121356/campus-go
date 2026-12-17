@@ -1,6 +1,6 @@
 {
  "source": "강원대학교 홈페이지 공지사항 (www.kangwon.ac.kr)",
- "fetchedAt": "2026-12-16T09:27:53.987Z",
+ "fetchedAt": "2026-12-17T01:44:10.375Z",
  "labels": {
   "general": "일반공지",
   "academic": "학사공지",
@@ -143,7 +143,7 @@
    {
     "board": "general",
     "id": "11746",
-    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
+    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
     "title": "[창업지원본부 창업교육센터] 2026 Startup Approach Week 운영(취·창업 진로 탐색 및 기술 창업 인식 캠페인)",
     "date": "2026.12.11",
     "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11746",
@@ -275,7 +275,7 @@
    {
     "board": "general",
     "id": "11736",
-    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
+    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
     "title": "[강릉앵커사업단] 2026학년도 제2차 G-Bridge Internship 참여 학생 모집 공고",
     "date": "2026.12.08",
     "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11736",
@@ -384,7 +384,7 @@
    {
     "board": "general",
     "id": "11726",
-    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
+    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
     "title": "[생활협동조합] 12/10 백록관식당 석식 운영 안내",
     "date": "2026.12.06",
     "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11726",
@@ -1305,6 +1305,28 @@
   "events": [
    {
     "board": "events",
+    "id": "3506",
+    "campus": "ALL",
+    "title": "「2027 강원대 예비 신입생 WINTER 런케이션」 참가자 모집 안내",
+    "date": "2026.12.17",
+    "url": "https://www.kangwon.ac.kr/ko/bbs/715/detail.do?pstSn=3506",
+    "by": "",
+    "body": "신청기간: 2026. 12. 24.(목) 09:00 ~ 2027. 1. 3.(일) 23:30 신청방법: 온라인 신청(네이버 폼 - https://naver.me/GsBY9FQZ ), 첨부 이미지 내 QR 코드 신청 수시 합격 예비 신입생 학생분들의 많은 참여 바랍니다. 목록으로 열람하신 페이지에 대해 만족하십니까? radio_button_unchecked radio_button_checked 매우만족 radio_button_unchecked radio_button_checked 만족 radio_button_unchecked radio_button_checked 보통 radio_button_unchecked radio_button_checked 불만족 radio_button_unchecked radio_button_checked 매우불만족 기타 의견 등록하기 수정 삭제 대학정보공시 개인정보처리방침 이메일무단수집거부 교내 사이트 KNU 기념품 쇼핑몰 KNU-큐브 & 메이커스페이스 강원대학교 교수회 강원대학교 교원양성지원센터 강원대학교 교육과정 강원대학교 발전기금재단 강원대학교병원 강원대학교신문방송사 강원문화연구소 강원종합기술연구원 강원창업보육센터 공동실험실습관 공동실험실습관(삼척) 공자학원 춘천공학교육혁신센터 과학영재교육원 교원초빙 교양교육원 교육연구소 교육연수원 교수학습개발원 국제교류처 국제농촌개발협력사업단 글쓰기센터 농업생명과학연구원",
+    "tel": "0335706227",
+    "summary": "신청기간: 2026. 12. 24.(목) 09:00 ~ 2027. 1. 3.(일) 23:30 신청방법: 온라인 신청(네이버 폼 - https://naver.me/GsBY9FQZ ), 첨부 이미지 내 QR 코드 신청 수시 합격 예비 신입생 학생분들의 많은 참여 바랍니다. 목록으로 열람하신",
+    "deadline": "2027-01-03",
+    "target": null,
+    "keywords": [
+     "2027",
+     "강원대",
+     "예비",
+     "신입생",
+     "WINTER",
+     "런케이션"
+    ]
+   },
+   {
+    "board": "events",
     "id": "3504",
     "campus": "ALL",
     "title": "[첨단소재나노융합 혁신융합대학사업단] 2026년 동계 3D 설계 전문역량 강화교육 모집 안내",
@@ -1386,6 +1408,28 @@
      "강원대학교",
      "감사와",
      "성원의"
+    ]
+   },
+   {
+    "board": "events",
+    "id": "3497",
+    "campus": "ALL ALL ALL ALL ALL",
+    "title": "AI시대 보유 데이터를 AI 혁신 성과로 연결하는 실전 전략 세미나 (26. 12. 8.)",
+    "date": "2026.12.03",
+    "url": "https://www.kangwon.ac.kr/ko/bbs/715/detail.do?pstSn=3497",
+    "by": "",
+    "body": "기업에서 보유하고 있는 데이터를 개인정보 이슈 없이 안전하게 활용하고, 실제 비즈니스 성과로 연결할 방법을 고민하고 계신가요? AI 시대를 맞아 데이터의 가치는 나날이 커지고 있지만, 다기관 데이터를 결합하고 현업에 바로 적용할 수 있는 실질적인 노하우를 찾기란 쉽지 않습니다. 이러한 현장의 고민에 구체적인 해답을 드리고자, 기업·기관의 데이터 기반 경영환경 대응과 AI 실무 역량 강화를 지원하는 「2026년 가명정보 기술 세미나」를 준비하였습니다. 이번 세미나에서는 LG U+의 통신데이터 활용 전략과 야나두의 AI 혁신 기반 성장 사례를 비롯해, 공공과 민간 분야의 검증된 데이터 결합·분석 우수사례를 현업 전문가들이 직접 공유할 예정입니다. 데이터를 보유하고 계시거나 AI를 접목한 새로운 비즈니스 기회를 모색 중인 기업·기관 관계자분들께 유익한 인사이트를 얻어가실 수 있는 자리이오니, 많은 관심과 참석을 부탁드립니다. □ 세미나 개최 개요 주 제: AI 시대 데이터 활용 역량 제고 전략 일 시: 2026. 12. 8.(화) 13:00~17:00 장 소: KT&G 상상마당 춘천스테이 나비홀 ※ 강원 춘천시 스포츠타운길399번길 22 대 상: 데이터 및 AI 활용에 관심 있는 기업·기관 관계자 등 40명 내외 주요내용 · LG U+ 통신데이터 활용: LG U+ 이종수 책임 · 도박문제 선제적 예방시스템 구축을 위한 분석 사례: 한국도박",
+    "tel": "07041200327",
+    "summary": "기업에서 보유하고 있는 데이터를 개인정보 이슈 없이 안전하게 활용하고, 실제 비즈니스 성과로 연결할 방법을 고민하고 계신가요? AI 시대를 맞아 데이터의 가치는 나날이 커지고 있지만, 다기관 데이터를 결합하고 현업에 바로 적용할 수 있는 실질적인 노하우를 찾기란 쉽지 않습니다. 이러한 ",
+    "deadline": null,
+    "target": null,
+    "keywords": [
+     "AI시대",
+     "보유",
+     "데이터를",
+     "AI",
+     "혁신",
+     "성과로"
     ]
    },
    {
@@ -1563,6 +1607,26 @@
    },
    {
     "board": "events",
+    "id": "3487",
+    "campus": "ALL ALL",
+    "title": "[특강] 강릉자유전공학부 월별진로설계특강(11월)",
+    "date": "2026.11.09",
+    "url": "https://www.kangwon.ac.kr/ko/bbs/715/detail.do?pstSn=3487",
+    "by": "",
+    "body": "■ 일시: 2026.11.16.(월) 11:00~ ■ 장소: 교육지원센터 222호 ■ 강사: 이커머스 래미팩토리 황재호 대표 ■ 강릉캠퍼스 학생들 모두 참여 가능합니다. (QR로 참여신청하세요~) ■ 문의: 자유전공학부 차유란(640-2551) 목록으로 열람하신 페이지에 대해 만족하십니까? radio_button_unchecked radio_button_checked 매우만족 radio_button_unchecked radio_button_checked 만족 radio_button_unchecked radio_button_checked 보통 radio_button_unchecked radio_button_checked 불만족 radio_button_unchecked radio_button_checked 매우불만족 기타 의견 등록하기 수정 삭제 대학정보공시 개인정보처리방침 이메일무단수집거부 교내 사이트 KNU 기념품 쇼핑몰 KNU-큐브 & 메이커스페이스 강원대학교 교수회 강원대학교 교원양성지원센터 강원대학교 교육과정 강원대학교 발전기금재단 강원대학교병원 강원대학교신문방송사 강원문화연구소 강원종합기술연구원 강원창업보육센터 공동실험실습관 공동실험실습관(삼척) 공자학원 춘천공학교육혁신센터 과학영재교육원 교원초빙 교양교육원 교육연구소 교육연수원 교수학습개발원 국제교류처 국제농촌개발협력사업단 글쓰기센터 농업생명과학연구원 농촌사회교육원 다전공 홈",
+    "tel": "0336402551",
+    "summary": "■ 일시: 2026.11.16.(월) 11:00~ ■ 장소: 교육지원센터 222호 ■ 강사: 이커머스 래미팩토리 황재호 대표 ■ 강릉캠퍼스 학생들 모두 참여 가능합니다. (QR로 참여신청하세요~) ■ 문의: 자유전공학부 차유란(640-2551) 목록으로 열람하신 페이지에 대해 만족하십니",
+    "deadline": null,
+    "target": null,
+    "keywords": [
+     "특강",
+     "강릉자유전공학부",
+     "월별진로설계특강",
+     "11월"
+    ]
+   },
+   {
+    "board": "events",
     "id": "3486",
     "campus": "ALL ALL",
     "title": "국내 최정상 보디빌더 이승철 초청 세미나 'DRAX ON SITE' 진행 안내",
@@ -1668,68 +1732,6 @@
      "창립",
      "학술대회",
      "안내"
-    ]
-   },
-   {
-    "board": "events",
-    "id": "3480",
-    "campus": "ALL",
-    "title": "강원 미래산업 AX 혁신과 지산학연 신사업 발굴 포럼 개최",
-    "date": "2026.10.21",
-    "url": "https://www.kangwon.ac.kr/ko/bbs/715/detail.do?pstSn=3480",
-    "by": "",
-    "body": "목록으로 열람하신 페이지에 대해 만족하십니까? radio_button_unchecked radio_button_checked 매우만족 radio_button_unchecked radio_button_checked 만족 radio_button_unchecked radio_button_checked 보통 radio_button_unchecked radio_button_checked 불만족 radio_button_unchecked radio_button_checked 매우불만족 기타 의견 등록하기 수정 삭제 대학정보공시 개인정보처리방침 이메일무단수집거부 교내 사이트 KNU 기념품 쇼핑몰 KNU-큐브 & 메이커스페이스 강원대학교 교수회 강원대학교 교원양성지원센터 강원대학교 교육과정 강원대학교 발전기금재단 강원대학교병원 강원대학교신문방송사 강원문화연구소 강원종합기술연구원 강원창업보육센터 공동실험실습관 공동실험실습관(삼척) 공자학원 춘천공학교육혁신센터 과학영재교육원 교원초빙 교양교육원 교육연구소 교육연수원 교수학습개발원 국제교류처 국제농촌개발협력사업단 글쓰기센터 농업생명과학연구원 농촌사회교육원 다전공 홈페이지 도서관 동물실험윤리위원회 발전기금재단 백령아트센터 보건의료교육 융합연구소 보건진료소 봉사은행 분자과학융합기술연구소 사회과학연구원 산림과학연구소 산업기술연구소 산학협력단 삼척공학교육혁신센터 삼척산학협력단 삼척평생교육원 의생명과학연구소 생명과",
-    "tel": "0336402870",
-    "summary": "강원 미래산업 AX 혁신과 지산학연 신사업 발굴을 위한 포럼이 개최됩니다.",
-    "deadline": null,
-    "target": "전체",
-    "keywords": [
-     "미래산업",
-     "AX혁신",
-     "지산학연",
-     "포럼"
-    ]
-   },
-   {
-    "board": "events",
-    "id": "3479",
-    "campus": "ALL",
-    "title": "[특강] 2026 강릉자유전공학부 진로설계 특강(10월)",
-    "date": "2026.10.19",
-    "url": "https://www.kangwon.ac.kr/ko/bbs/715/detail.do?pstSn=3479",
-    "by": "",
-    "body": "■ 일시: 2026.10.26.(월) 11:00~ ■ 장소: 교육지원센터 119호 ■ 강사: 지역인재 7급 합격자(경제학과) ■ 강릉캠퍼스 학생들 모두 참여 가능합니다. (QR로 참여신청하세요~) ■ 문의: 자유전공학부 차유란(640-2551) 목록으로 열람하신 페이지에 대해 만족하십니까? radio_button_unchecked radio_button_checked 매우만족 radio_button_unchecked radio_button_checked 만족 radio_button_unchecked radio_button_checked 보통 radio_button_unchecked radio_button_checked 불만족 radio_button_unchecked radio_button_checked 매우불만족 기타 의견 등록하기 수정 삭제 대학정보공시 개인정보처리방침 이메일무단수집거부 교내 사이트 KNU 기념품 쇼핑몰 KNU-큐브 & 메이커스페이스 강원대학교 교수회 강원대학교 교원양성지원센터 강원대학교 교육과정 강원대학교 발전기금재단 강원대학교병원 강원대학교신문방송사 강원문화연구소 강원종합기술연구원 강원창업보육센터 공동실험실습관 공동실험실습관(삼척) 공자학원 춘천공학교육혁신센터 과학영재교육원 교원초빙 교양교육원 교육연구소 교육연수원 교수학습개발원 국제교류처 국제농촌개발협력사업단 글쓰기센터 농업생명과학연구원 농촌사회교육원 다전공 홈",
-    "tel": "0336402551",
-    "summary": "■ 일시: 2026.10.26.(월) 11:00~ ■ 장소: 교육지원센터 119호 ■ 강사: 지역인재 7급 합격자(경제학과) ■ 강릉캠퍼스 학생들 모두 참여 가능합니다. (QR로 참여신청하세요~) ■ 문의: 자유전공학부 차유란(640-2551) 목록으로 열람하신 페이지에 대해 만족하십니",
-    "deadline": null,
-    "target": null,
-    "keywords": [
-     "특강",
-     "2026",
-     "강릉자유전공학부",
-     "진로설계",
-     "10월"
-    ]
-   },
-   {
-    "board": "events",
-    "id": "3478",
-    "campus": "ALL",
-    "title": "'양자컴퓨팅 이론 &실습 4주 부트캠프'",
-    "date": "2026.10.19",
-    "url": "https://www.kangwon.ac.kr/ko/bbs/715/detail.do?pstSn=3478",
-    "by": "",
-    "body": "목록으로 열람하신 페이지에 대해 만족하십니까? radio_button_unchecked radio_button_checked 매우만족 radio_button_unchecked radio_button_checked 만족 radio_button_unchecked radio_button_checked 보통 radio_button_unchecked radio_button_checked 불만족 radio_button_unchecked radio_button_checked 매우불만족 기타 의견 등록하기 수정 삭제 대학정보공시 개인정보처리방침 이메일무단수집거부 교내 사이트 KNU 기념품 쇼핑몰 KNU-큐브 & 메이커스페이스 강원대학교 교수회 강원대학교 교원양성지원센터 강원대학교 교육과정 강원대학교 발전기금재단 강원대학교병원 강원대학교신문방송사 강원문화연구소 강원종합기술연구원 강원창업보육센터 공동실험실습관 공동실험실습관(삼척) 공자학원 춘천공학교육혁신센터 과학영재교육원 교원초빙 교양교육원 교육연구소 교육연수원 교수학습개발원 국제교류처 국제농촌개발협력사업단 글쓰기센터 농업생명과학연구원 농촌사회교육원 다전공 홈페이지 도서관 동물실험윤리위원회 발전기금재단 백령아트센터 보건의료교육 융합연구소 보건진료소 봉사은행 분자과학융합기술연구소 사회과학연구원 산림과학연구소 산업기술연구소 산학협력단 삼척공학교육혁신센터 삼척산학협력단 삼척평생교육원 의생명과학연구소 생명과",
-    "tel": "0336402266",
-    "summary": "목록으로 열람하신 페이지에 대해 만족하십니까? radio_button_unchecked radio_button_checked 매우만족 radio_button_unchecked radio_button_checked 만족 radio_button_unchecked radio_button_ch",
-    "deadline": null,
-    "target": null,
-    "keywords": [
-     "'양자컴퓨팅",
-     "이론",
-     "&실습",
-     "4주",
-     "부트캠프'"
     ]
    }
   ]
