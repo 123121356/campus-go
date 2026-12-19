@@ -1,6 +1,6 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-19T12:29:42.631Z",
+ "updatedAt": "2026-12-19T21:28:46.151Z",
  "mode": "rule",
  "sources": {
   "dc": {
@@ -10,8 +10,8 @@
   },
   "google": {
    "ok": true,
-   "used": 9,
-   "note": "10개 중 9개 사용"
+   "used": 10,
+   "note": "10개 중 10개 사용"
   },
   "youtube": {
    "ok": false,
@@ -33,23 +33,7 @@
  "topics": [
   {
    "id": "t1",
-   "title": "대한민국 행정안전부 장관",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '대한민국 행정안전부 장관' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-19",
-   "days": 1
-  },
-  {
-   "id": "t2",
-   "title": "권오을",
+   "title": "saint-pierre mi",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 1000+)",
    "sources": [
@@ -57,47 +41,63 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '권오을' 검색이 많이 늘었대요 🔎"
+    "요즘 'saint-pierre milizac 대 psg' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "days": 1
+  },
+  {
+   "id": "t2",
+   "title": "김연경",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '김연경' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
    "days": 1
   },
   {
    "id": "t3",
-   "title": "로이킴",
+   "title": "barcelona vs re",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
+   "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '로이킴' 검색이 많이 늘었대요 🔎"
+    "요즘 'barcelona vs real sociedad' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
    "days": 1
   },
   {
    "id": "t4",
-   "title": "김민석",
+   "title": "프리미어리그 순위",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
+   "summary": "구글 인기 검색어 (검색 100+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '김민석' 검색이 많이 늘었대요 🔎"
+    "요즘 '프리미어리그 순위' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
    "days": 1
   },
   {
    "id": "t5",
-   "title": "이선민",
+   "title": "맨시티 대 헐 시티",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -105,58 +105,58 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '이선민' 검색이 많이 늘었대요 🔎"
+    "요즘 '맨시티 대 헐 시티' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
    "days": 1
   },
   {
    "id": "t6",
-   "title": "장재인",
+   "title": "바르셀로나 대 레알 소시에다",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
+   "summary": "구글 인기 검색어 (검색 2000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '장재인' 검색이 많이 늘었대요 🔎"
+    "요즘 '바르셀로나 대 레알 소시에다드' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
    "days": 1
   },
   {
    "id": "t7",
-   "title": "김정현 아나운서",
+   "title": "ลิเวอร์พูล พบ ส",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
+   "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '김정현 아나운서' 검색이 많이 늘었대요 🔎"
+    "요즘 'ลิเวอร์พูล พบ สเปอร์ส' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
    "days": 1
   },
   {
    "id": "t8",
-   "title": "구성환",
+   "title": "liverpool vs sp",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
+   "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '구성환' 검색이 많이 늘었대요 🔎"
+    "요즘 'liverpool vs spurs' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
    "days": 1
   },
   {
@@ -174,8 +174,144 @@
     "취업 커뮤니티에서 요즘 '개발자' 얘기가 많아요."
    ],
    "firstSeen": "2026-11-06",
+   "lastSeen": "2026-12-20",
+   "days": 45
+  },
+  {
+   "id": "t1",
+   "title": "대한민국 행정안전부 장관",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '대한민국 행정안전부 장관' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-19",
    "lastSeen": "2026-12-19",
-   "days": 44
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t2",
+   "title": "권오을",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '권오을' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-19",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t3",
+   "title": "로이킴",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '로이킴' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-19",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t4",
+   "title": "김민석",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '김민석' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-19",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t5",
+   "title": "이선민",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '이선민' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-19",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t6",
+   "title": "장재인",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '장재인' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-19",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t7",
+   "title": "김정현 아나운서",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '김정현 아나운서' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-19",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t8",
+   "title": "구성환",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '구성환' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-19",
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t1",
@@ -185,7 +321,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '나성범' 검색이 많이 늘었대요 🔎"
    ],
@@ -202,7 +338,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '정동윤' 검색이 많이 늘었대요 🔎"
    ],
@@ -219,7 +355,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '유격수' 검색이 많이 늘었대요 🔎"
    ],
@@ -236,7 +372,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '위조' 검색이 많이 늘었대요 🔎"
    ],
@@ -253,7 +389,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '테라노스' 검색이 많이 늘었대요 🔎"
    ],
@@ -270,7 +406,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '배두나' 검색이 많이 늘었대요 🔎"
    ],
@@ -287,7 +423,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '수원발 ktx' 검색이 많이 늘었대요 🔎"
    ],
@@ -304,7 +440,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '차승원' 검색이 많이 늘었대요 🔎"
    ],
@@ -567,145 +703,18 @@
    "lastSeen": "2026-12-18",
    "days": 1,
    "cooling": true
-  },
-  {
-   "id": "t8",
-   "title": "사업",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 1000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '사업' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-18",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "중동신도시",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '중동신도시' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-18",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "농협은행",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '농협은행' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-18",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "리노베이션",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '리노베이션' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-18",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "kbo",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'kbo' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-18",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "인천광역시",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '인천광역시' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-18",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "차정원",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '차정원' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-18",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t7",
-   "title": "이삭토스트",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '이삭토스트' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-18",
-   "days": 1,
-   "cooling": true
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-19T21:28:46.151Z",
+   "mode": "rule",
+   "topics": 9,
+   "ok": [
+    "dc",
+    "google"
+   ]
+  },
   {
    "at": "2026-12-19T12:29:42.631Z",
    "mode": "rule",
@@ -1050,15 +1059,6 @@
   },
   {
    "at": "2026-11-26T21:42:39.193Z",
-   "mode": "rule",
-   "topics": 9,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-11-26T08:35:02.010Z",
    "mode": "rule",
    "topics": 9,
    "ok": [
