@@ -1,6 +1,6 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-22T23:18:00.489Z",
+ "updatedAt": "2026-12-23T06:14:43.586Z",
  "mode": "rule",
  "sources": {
   "dc": {
@@ -33,15 +33,15 @@
  "topics": [
   {
    "id": "t1",
-   "title": "오픈ai",
+   "title": "헌혈",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
+   "summary": "구글 인기 검색어 (검색 1000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '오픈ai' 검색이 많이 늘었대요 🔎"
+    "요즘 '헌혈' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23",
@@ -49,7 +49,7 @@
   },
   {
    "id": "t2",
-   "title": "나스닥 100",
+   "title": "warriors vs mav",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -57,7 +57,7 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '나스닥 100' 검색이 많이 늘었대요 🔎"
+    "요즘 'warriors vs mavericks' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23",
@@ -65,15 +65,15 @@
   },
   {
    "id": "t3",
-   "title": "한국은행",
+   "title": "김용빈",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 5000+)",
+   "summary": "구글 인기 검색어 (검색 1000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '한국은행' 검색이 많이 늘었대요 🔎"
+    "요즘 '김용빈' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23",
@@ -81,15 +81,15 @@
   },
   {
    "id": "t4",
-   "title": "필라델피아 반도체 지수",
+   "title": "충남혁신도시",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
+   "summary": "구글 인기 검색어 (검색 1000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '필라델피아 반도체 지수' 검색이 많이 늘었대요 🔎"
+    "요즘 '충남혁신도시' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23",
@@ -97,15 +97,15 @@
   },
   {
    "id": "t5",
-   "title": "농협",
+   "title": "김주원",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
+   "summary": "구글 인기 검색어 (검색 2000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '농협' 검색이 많이 늘었대요 🔎"
+    "요즘 '김주원' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23",
@@ -113,7 +113,7 @@
   },
   {
    "id": "t6",
-   "title": "추미애",
+   "title": "에어서울",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -121,7 +121,7 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '추미애' 검색이 많이 늘었대요 🔎"
+    "요즘 '에어서울' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23",
@@ -129,7 +129,7 @@
   },
   {
    "id": "t7",
-   "title": "대구광역시",
+   "title": "yg",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 100+)",
    "sources": [
@@ -137,7 +137,7 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '대구광역시' 검색이 많이 늘었대요 🔎"
+    "요즘 'yg' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23",
@@ -145,15 +145,15 @@
   },
   {
    "id": "t8",
-   "title": "inter vs lazio",
+   "title": "안경",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
+   "summary": "구글 인기 검색어 (검색 2000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 'inter vs lazio' 검색이 많이 늘었대요 🔎"
+    "요즘 '안경' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23",
@@ -179,13 +179,149 @@
   },
   {
    "id": "t1",
+   "title": "오픈ai",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '오픈ai' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t2",
+   "title": "나스닥 100",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '나스닥 100' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t3",
+   "title": "한국은행",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 5000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '한국은행' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t4",
+   "title": "필라델피아 반도체 지수",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '필라델피아 반도체 지수' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t5",
+   "title": "농협",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '농협' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t6",
+   "title": "추미애",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '추미애' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t7",
+   "title": "대구광역시",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '대구광역시' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t8",
+   "title": "inter vs lazio",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'inter vs lazio' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t1",
    "title": "sri lanka natio",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 2000+)",
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'sri lanka national cricket team vs india national cricket team match scoreca"
    ],
@@ -202,7 +338,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '송지효' 검색이 많이 늘었대요 🔎"
    ],
@@ -219,7 +355,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '정유미' 검색이 많이 늘었대요 🔎"
    ],
@@ -236,7 +372,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '부천 하나은행' 검색이 많이 늘었대요 🔎"
    ],
@@ -253,7 +389,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '복지' 검색이 많이 늘었대요 🔎"
    ],
@@ -270,7 +406,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '민지' 검색이 많이 늘었대요 🔎"
    ],
@@ -287,7 +423,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '연비' 검색이 많이 늘었대요 🔎"
    ],
@@ -304,7 +440,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'xbox' 검색이 많이 늘었대요 🔎"
    ],
@@ -567,145 +703,18 @@
    "lastSeen": "2026-12-22",
    "days": 1,
    "cooling": true
-  },
-  {
-   "id": "t8",
-   "title": "말자쇼",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '말자쇼' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "이더리움",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '이더리움' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "대우건설",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '대우건설' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "포스코퓨처엠",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '포스코퓨처엠' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "서울 눈",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '서울 눈' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "테니스 선수",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '테니스 선수' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "k-컬처밸리 아레나",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'k-컬처밸리 아레나' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t7",
-   "title": "수도권 광역급행철도 c노선",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '수도권 광역급행철도 c노선' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
-   "days": 1,
-   "cooling": true
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-23T06:14:43.586Z",
+   "mode": "rule",
+   "topics": 9,
+   "ok": [
+    "dc",
+    "google"
+   ]
+  },
   {
    "at": "2026-12-22T23:18:00.489Z",
    "mode": "rule",
@@ -1050,15 +1059,6 @@
   },
   {
    "at": "2026-12-02T03:00:33.344Z",
-   "mode": "rule",
-   "topics": 9,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-12-01T02:32:33.744Z",
    "mode": "rule",
    "topics": 9,
    "ok": [
