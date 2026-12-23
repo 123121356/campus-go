@@ -1,6 +1,6 @@
 {
  "source": "강원대학교 홈페이지 공지사항 (www.kangwon.ac.kr)",
- "fetchedAt": "2026-12-22T02:35:23.460Z",
+ "fetchedAt": "2026-12-23T01:08:07.051Z",
  "labels": {
   "general": "일반공지",
   "academic": "학사공지",
@@ -11,8 +11,30 @@
   "general": [
    {
     "board": "general",
+    "id": "11774",
+    "campus": "춘천\n삼척",
+    "title": "2026-2차 기초학습역량 강화 온라인 프로그램 안내(수학, 과학, 영어)",
+    "date": "2026.12.22",
+    "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11774",
+    "by": "",
+    "body": "가. 프로그램 개요 - 프로그램명: 기초학습역량 강화 프로그램 「My Level AI 튜터」 - 학습 기간: 2026. 12. 30.(수) ~ 2027. 2. 5.(금) - 학습 대상: 춘천·삼척캠퍼스 소속 재학생 (선착순 500명) - 학습 내용: 수학, 과학, 영어 ※ 세부 내용은 붙임 포스터 참조 - 학습 방법: 온라인 자기주도학습 - 참여 혜택: 우수 활동 장학금 지급(개인별 최대 10만 원, 10명 선발) 나. 신청 기간 및 방법 - 신청 기간: 2026. 12. 22.(화) ~ 12. 29.(화) - 신청 방법: 비교과통합관리시스템(K-Proud)을 통한 신청 ※ https://kproud.kangwon.ac.kr/kproud/index.do",
+    "tel": "0332507452",
+    "summary": "가. 프로그램 개요 - 프로그램명: 기초학습역량 강화 프로그램 「My Level AI 튜터」 - 학습 기간: 2026. 12. 30.(수) ~ 2027. 2. 5.(금) - 학습 대상: 춘천·삼척캠퍼스 소속 재학생 (선착순 500명) - 학습 내용: 수학, 과학, 영어 ※ 세부 내용은 ",
+    "deadline": "2027-02-05",
+    "target": null,
+    "keywords": [
+     "2026-2차",
+     "기초학습역량",
+     "강화",
+     "온라인",
+     "프로그램",
+     "안내"
+    ]
+   },
+   {
+    "board": "general",
     "id": "11770",
-    "campus": "삼척",
+    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
     "title": "2026학년도 동계방학 중 통학버스 운행계획 알림",
     "date": "2026.12.21",
     "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11770",
@@ -137,6 +159,28 @@
      "중국",
      "단기연수생",
      "추가모집"
+    ]
+   },
+   {
+    "board": "general",
+    "id": "11760",
+    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
+    "title": "강원대학교 생활관 개축 임대형 민자사업(BTL) PQ 질의에 대한 답변",
+    "date": "2026.12.17",
+    "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11760",
+    "by": "",
+    "body": "시설사업기본계획에 의해 “PQ 질의 접수”를 진행하였으며, 접수한 질의 내용에 대하여 붙임과 같이 “PQ 질의 답변서”를 게시 합니다. 붙임 1. 답변서 1부. 2. 답변서 첨부파일 1부. 3. 애듀맥 답변 공문 1부. 끝.",
+    "tel": "0337608075",
+    "summary": "시설사업기본계획에 의해 “PQ 질의 접수”를 진행하였으며, 접수한 질의 내용에 대하여 붙임과 같이 “PQ 질의 답변서”를 게시 합니다. 붙임 1. 답변서 1부. 2. 답변서 첨부파일 1부. 3. 애듀맥 답변 공문 1부. 끝.",
+    "deadline": null,
+    "target": null,
+    "keywords": [
+     "강원대학교",
+     "생활관",
+     "개축",
+     "임대형",
+     "민자사업",
+     "BTL"
     ]
    },
    {
@@ -400,50 +444,6 @@
      "Startup",
      "Approach",
      "Week"
-    ]
-   },
-   {
-    "board": "general",
-    "id": "11745",
-    "campus": "삼척",
-    "title": "5공학관식당 환경개선 공사로 인한 통행 제한 안내",
-    "date": "2026.12.10",
-    "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11745",
-    "by": "",
-    "body": "5공학관식당 환경개선 공사로 인한 통행 제한 안내 기 간 : 2026. 12. 14.(월) ~ 2026. 12. 15.(화) 사 유 : 5공학관식당 철거작업으로 폐기물 적재 및 반출 제한 구역 : 제5공학관 건물 전면 주차장 통행에 불편을 드려 대단히 죄송하며 빠른 시일내 작업을 마치도록 노력하겠습니다.",
-    "tel": "0335706464",
-    "summary": "5공학관식당 환경개선 공사로 인한 통행 제한 안내 기 간 : 2026. 12. 14.(월) ~ 2026. 12. 15.(화) 사 유 : 5공학관식당 철거작업으로 폐기물 적재 및 반출 제한 구역 : 제5공학관 건물 전면 주차장 통행에 불편을 드려 대단히 죄송하며 빠른 시일내 작업을 마치도",
-    "deadline": "2026-12-15",
-    "target": null,
-    "keywords": [
-     "5공학관식당",
-     "환경개선",
-     "공사로",
-     "인한",
-     "통행",
-     "제한"
-    ]
-   },
-   {
-    "board": "general",
-    "id": "11743",
-    "campus": "ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL ALL",
-    "title": "글로벌 테크기업(Google, Microsoft, AWS, Oracle) 현장체험 최종 참가자 선정 결과 알림",
-    "date": "2026.12.10",
-    "url": "https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11743",
-    "by": "",
-    "body": "2026학년도 2학기 글로벌 테크기업(Google, Microsoft, AWS, Oracle) 현장체험 최종 선발 명단 알림 글로벌 테크기업(Google, Microsoft, AWS, Oracle) 현장체험 최종 선발 명단을 안내드립니다. 가. 활동기긴: 2026.12월 ~ 2027. 1월 나. 최종 선발자: 붙임참조 다. 활동 내용: 글로벌 테크기업(Google, Microsoft, AWS, Oracle) 현장체험 라. 향후 일정: 게별적으로 연락하여 일정 공지 ※ 기타 문의 사항은(현장체험오픈센터, 033-760-8173)으로 문의 바랍니다.",
-    "tel": "0337608173",
-    "summary": "2026학년도 2학기 글로벌 테크기업(Google, Microsoft, AWS, Oracle) 현장체험 최종 선발 명단 알림 글로벌 테크기업(Google, Microsoft, AWS, Oracle) 현장체험 최종 선발 명단을 안내드립니다. 가. 활동기긴: 2026.12월 ~ 2027. ",
-    "deadline": null,
-    "target": null,
-    "keywords": [
-     "글로벌",
-     "테크기업",
-     "Google",
-     "Microsoft",
-     "AWS",
-     "Oracle"
     ]
    }
   ],
