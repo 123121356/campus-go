@@ -1,6 +1,6 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-23T23:12:54.953Z",
+ "updatedAt": "2026-12-24T06:22:24.170Z",
  "mode": "rule",
  "sources": {
   "dc": {
@@ -10,8 +10,8 @@
   },
   "google": {
    "ok": true,
-   "used": 10,
-   "note": "10개 중 10개 사용"
+   "used": 9,
+   "note": "10개 중 9개 사용"
   },
   "youtube": {
    "ok": false,
@@ -33,15 +33,15 @@
  "topics": [
   {
    "id": "t1",
-   "title": "nvda",
+   "title": "손해배상",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
+   "summary": "구글 인기 검색어 (검색 100+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 'nvda' 검색이 많이 늘었대요 🔎"
+    "요즘 '손해배상' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-24",
    "lastSeen": "2026-12-24",
@@ -49,15 +49,15 @@
   },
   {
    "id": "t2",
-   "title": "전환사채",
+   "title": "위례신도시",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
+   "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '전환사채' 검색이 많이 늘었대요 🔎"
+    "요즘 '위례신도시' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-24",
    "lastSeen": "2026-12-24",
@@ -65,15 +65,15 @@
   },
   {
    "id": "t3",
-   "title": "신인감독 김연경 2",
+   "title": "신현 송",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 5000+)",
+   "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '신인감독 김연경 2' 검색이 많이 늘었대요 🔎"
+    "요즘 '신현 송' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-24",
    "lastSeen": "2026-12-24",
@@ -81,7 +81,7 @@
   },
   {
    "id": "t4",
-   "title": "현대카드",
+   "title": "풍자",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -89,7 +89,7 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '현대카드' 검색이 많이 늘었대요 🔎"
+    "요즘 '풍자' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-24",
    "lastSeen": "2026-12-24",
@@ -97,55 +97,7 @@
   },
   {
    "id": "t5",
-   "title": "청년",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '청년' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24",
-   "days": 1
-  },
-  {
-   "id": "t6",
-   "title": "전기 자동차",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '전기 자동차' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24",
-   "days": 1
-  },
-  {
-   "id": "t7",
-   "title": "수익률",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '수익률' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24",
-   "days": 1
-  },
-  {
-   "id": "t8",
-   "title": "택시",
+   "title": "공무원노동조합연맹",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 2000+)",
    "sources": [
@@ -153,7 +105,55 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '택시' 검색이 많이 늘었대요 🔎"
+    "요즘 '공무원노동조합연맹' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1
+  },
+  {
+   "id": "t6",
+   "title": "сеул",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 'сеул' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1
+  },
+  {
+   "id": "t7",
+   "title": "삼성중공업",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '삼성중공업' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1
+  },
+  {
+   "id": "t8",
+   "title": "광주광역시",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '광주광역시' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-24",
    "lastSeen": "2026-12-24",
@@ -179,13 +179,149 @@
   },
   {
    "id": "t1",
+   "title": "nvda",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'nvda' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t2",
+   "title": "전환사채",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '전환사채' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t3",
+   "title": "신인감독 김연경 2",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 5000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '신인감독 김연경 2' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t4",
+   "title": "현대카드",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '현대카드' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t5",
+   "title": "청년",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '청년' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t6",
+   "title": "전기 자동차",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '전기 자동차' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t7",
+   "title": "수익률",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '수익률' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t8",
+   "title": "택시",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 2000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '택시' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t1",
    "title": "수지",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '수지' 검색이 많이 늘었대요 🔎"
    ],
@@ -202,7 +338,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'pce' 검색이 많이 늘었대요 🔎"
    ],
@@ -219,7 +355,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '유기 발광 다이오드' 검색이 많이 늘었대요 🔎"
    ],
@@ -236,7 +372,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '유진 박' 검색이 많이 늘었대요 🔎"
    ],
@@ -253,7 +389,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '괴산사랑' 검색이 많이 늘었대요 🔎"
    ],
@@ -270,7 +406,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '서현숙' 검색이 많이 늘었대요 🔎"
    ],
@@ -287,7 +423,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'persib bandung vs bhayangkara fc' 검색이 많이 늘었대요 🔎"
    ],
@@ -304,7 +440,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '김연경' 검색이 많이 늘었대요 🔎"
    ],
@@ -567,145 +703,18 @@
    "lastSeen": "2026-12-23",
    "days": 1,
    "cooling": true
-  },
-  {
-   "id": "t8",
-   "title": "inter vs lazio",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'inter vs lazio' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "sri lanka natio",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'sri lanka national cricket team vs india national cricket team match scoreca"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "송지효",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '송지효' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "정유미",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '정유미' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "부천 하나은행",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '부천 하나은행' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "복지",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '복지' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "민지",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '민지' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t7",
-   "title": "연비",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '연비' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22",
-   "days": 1,
-   "cooling": true
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-24T06:22:24.170Z",
+   "mode": "rule",
+   "topics": 9,
+   "ok": [
+    "dc",
+    "google"
+   ]
+  },
   {
    "at": "2026-12-23T23:12:54.953Z",
    "mode": "rule",
@@ -1050,15 +1059,6 @@
   },
   {
    "at": "2026-12-04T20:58:43.380Z",
-   "mode": "rule",
-   "topics": 9,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-12-04T08:02:02.430Z",
    "mode": "rule",
    "topics": 9,
    "ok": [
