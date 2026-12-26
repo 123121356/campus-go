@@ -1,6 +1,6 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-26T13:25:42.293Z",
+ "updatedAt": "2026-12-26T22:01:28.309Z",
  "mode": "rule",
  "sources": {
   "dc": {
@@ -33,23 +33,7 @@
  "topics": [
   {
    "id": "t1",
-   "title": "로또1256",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '로또1256' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1
-  },
-  {
-   "id": "t2",
-   "title": "면세점",
+   "title": "맨체스터 유나이티드 fc",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 100+)",
    "sources": [
@@ -57,47 +41,31 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '면세점' 검색이 많이 늘었대요 🔎"
+    "요즘 '맨체스터 유나이티드 fc' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1
+  },
+  {
+   "id": "t2",
+   "title": "김종국",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '김종국' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
    "days": 1
   },
   {
    "id": "t3",
-   "title": "aston villa vs",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 'aston villa vs leeds' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1
-  },
-  {
-   "id": "t4",
-   "title": "사고",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '사고' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1
-  },
-  {
-   "id": "t5",
-   "title": "한갱",
+   "title": "newcastle vs ma",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -105,47 +73,63 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '한갱' 검색이 많이 늘었대요 🔎"
+    "요즘 'newcastle vs man city' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1
+  },
+  {
+   "id": "t4",
+   "title": "풀럼 대 브라이턴 & 호브",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '풀럼 대 브라이턴 & 호브 앨비언 fc' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1
+  },
+  {
+   "id": "t5",
+   "title": "미오탱",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '미오탱' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
    "days": 1
   },
   {
    "id": "t6",
-   "title": "애스턴 빌라 대 리즈 유나이",
+   "title": "hull vs liverpo",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
+   "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '애스턴 빌라 대 리즈 유나이티드' 검색이 많이 늘었대요 🔎"
+    "요즘 'hull vs liverpool' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
    "days": 1
   },
   {
    "id": "t7",
-   "title": "weather tomorro",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 5000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 'weather tomorrow' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1
-  },
-  {
-   "id": "t8",
-   "title": "천궁",
+   "title": "에버튼 대 선덜랜드 순위",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
@@ -153,10 +137,26 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '천궁' 검색이 많이 늘었대요 🔎"
+    "요즘 '에버튼 대 선덜랜드 순위' 검색이 많이 늘었대요 🔎"
    ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1
+  },
+  {
+   "id": "t8",
+   "title": "엄지성",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '엄지성' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
    "days": 1
   },
   {
@@ -174,8 +174,144 @@
     "취업 커뮤니티에서 요즘 '개발자' 얘기가 많아요."
    ],
    "firstSeen": "2026-11-06",
+   "lastSeen": "2026-12-27",
+   "days": 52
+  },
+  {
+   "id": "t1",
+   "title": "로또1256",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '로또1256' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-26",
    "lastSeen": "2026-12-26",
-   "days": 51
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t2",
+   "title": "면세점",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '면세점' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t3",
+   "title": "aston villa vs",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'aston villa vs leeds' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t4",
+   "title": "사고",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '사고' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t5",
+   "title": "한갱",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '한갱' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t6",
+   "title": "애스턴 빌라 대 리즈 유나이",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 2000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '애스턴 빌라 대 리즈 유나이티드' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t7",
+   "title": "weather tomorro",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 5000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'weather tomorrow' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t8",
+   "title": "천궁",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '천궁' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t1",
@@ -185,7 +321,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '원주 db 대 안양 정관장' 검색이 많이 늘었대요 🔎"
    ],
@@ -202,7 +338,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '항소' 검색이 많이 늘었대요 🔎"
    ],
@@ -219,7 +355,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '클리프 부스의 더 뻔뻔한 모험' 검색이 많이 늘었대요 🔎"
    ],
@@ -236,7 +372,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '운임' 검색이 많이 늘었대요 🔎"
    ],
@@ -253,7 +389,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '카드론' 검색이 많이 늘었대요 🔎"
    ],
@@ -270,7 +406,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '주주' 검색이 많이 늘었대요 🔎"
    ],
@@ -287,7 +423,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '전현무계획' 검색이 많이 늘었대요 🔎"
    ],
@@ -304,7 +440,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '류수영' 검색이 많이 늘었대요 🔎"
    ],
@@ -567,145 +703,18 @@
    "lastSeen": "2026-12-25",
    "days": 1,
    "cooling": true
-  },
-  {
-   "id": "t8",
-   "title": "라이엇",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '라이엇' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "roblox",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'roblox' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "fc온라인",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'fc온라인' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "천천히 강렬하게 파트3",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '천천히 강렬하게 파트3' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "성시경 사랑이 눈에 보이는",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '성시경 사랑이 눈에 보이는 것보다 가까이 있음' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "에어버스 a321neo",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '에어버스 a321neo' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "소방",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '소방' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t7",
-   "title": "서장훈",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '서장훈' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-26T22:01:28.309Z",
+   "mode": "rule",
+   "topics": 9,
+   "ok": [
+    "dc",
+    "google"
+   ]
+  },
   {
    "at": "2026-12-26T13:25:42.293Z",
    "mode": "rule",
@@ -1050,15 +1059,6 @@
   },
   {
    "at": "2026-12-08T02:17:44.750Z",
-   "mode": "rule",
-   "topics": 9,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-12-07T08:32:41.686Z",
    "mode": "rule",
    "topics": 9,
    "ok": [
