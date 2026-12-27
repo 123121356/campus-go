@@ -1,6 +1,6 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-26T22:01:28.309Z",
+ "updatedAt": "2026-12-27T05:58:50.374Z",
  "mode": "rule",
  "sources": {
   "dc": {
@@ -33,15 +33,15 @@
  "topics": [
   {
    "id": "t1",
-   "title": "맨체스터 유나이티드 fc",
+   "title": "장흥군",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
+   "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '맨체스터 유나이티드 fc' 검색이 많이 늘었대요 🔎"
+    "요즘 '장흥군' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27",
@@ -49,7 +49,7 @@
   },
   {
    "id": "t2",
-   "title": "김종국",
+   "title": "도루",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
@@ -57,7 +57,7 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '김종국' 검색이 많이 늘었대요 🔎"
+    "요즘 '도루' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27",
@@ -65,7 +65,7 @@
   },
   {
    "id": "t3",
-   "title": "newcastle vs ma",
+   "title": "철도",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -73,7 +73,7 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 'newcastle vs man city' 검색이 많이 늘었대요 🔎"
+    "요즘 '철도' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27",
@@ -81,55 +81,7 @@
   },
   {
    "id": "t4",
-   "title": "풀럼 대 브라이턴 & 호브",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '풀럼 대 브라이턴 & 호브 앨비언 fc' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "days": 1
-  },
-  {
-   "id": "t5",
-   "title": "미오탱",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '미오탱' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "days": 1
-  },
-  {
-   "id": "t6",
-   "title": "hull vs liverpo",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 'hull vs liverpool' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "days": 1
-  },
-  {
-   "id": "t7",
-   "title": "에버튼 대 선덜랜드 순위",
+   "title": "고속철도",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
@@ -137,15 +89,15 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '에버튼 대 선덜랜드 순위' 검색이 많이 늘었대요 🔎"
+    "요즘 '고속철도' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27",
    "days": 1
   },
   {
-   "id": "t8",
-   "title": "엄지성",
+   "id": "t5",
+   "title": "자녀",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -153,7 +105,55 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '엄지성' 검색이 많이 늘었대요 🔎"
+    "요즘 '자녀' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1
+  },
+  {
+   "id": "t6",
+   "title": "주식시장",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '주식시장' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1
+  },
+  {
+   "id": "t7",
+   "title": "퇴직",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 2000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '퇴직' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1
+  },
+  {
+   "id": "t8",
+   "title": "강원랜드",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '강원랜드' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27",
@@ -179,13 +179,149 @@
   },
   {
    "id": "t1",
-   "title": "로또1256",
+   "title": "맨체스터 유나이티드 fc",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '맨체스터 유나이티드 fc' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t2",
+   "title": "김종국",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '김종국' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t3",
+   "title": "newcastle vs ma",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
     "google"
    ],
    "heat": 2,
+   "lines": [
+    "요즘 'newcastle vs man city' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t4",
+   "title": "풀럼 대 브라이턴 & 호브",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '풀럼 대 브라이턴 & 호브 앨비언 fc' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t5",
+   "title": "미오탱",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '미오탱' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t6",
+   "title": "hull vs liverpo",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'hull vs liverpool' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t7",
+   "title": "에버튼 대 선덜랜드 순위",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '에버튼 대 선덜랜드 순위' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t8",
+   "title": "엄지성",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '엄지성' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t1",
+   "title": "로또1256",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 1,
    "lines": [
     "요즘 '로또1256' 검색이 많이 늘었대요 🔎"
    ],
@@ -202,7 +338,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '면세점' 검색이 많이 늘었대요 🔎"
    ],
@@ -219,7 +355,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'aston villa vs leeds' 검색이 많이 늘었대요 🔎"
    ],
@@ -236,7 +372,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '사고' 검색이 많이 늘었대요 🔎"
    ],
@@ -253,7 +389,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '한갱' 검색이 많이 늘었대요 🔎"
    ],
@@ -270,7 +406,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '애스턴 빌라 대 리즈 유나이티드' 검색이 많이 늘었대요 🔎"
    ],
@@ -287,7 +423,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'weather tomorrow' 검색이 많이 늘었대요 🔎"
    ],
@@ -304,7 +440,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '천궁' 검색이 많이 늘었대요 🔎"
    ],
@@ -567,145 +703,18 @@
    "lastSeen": "2026-12-26",
    "days": 1,
    "cooling": true
-  },
-  {
-   "id": "t8",
-   "title": "천천히 강렬 하게",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '천천히 강렬 하게' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "땅집고",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '땅집고' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "고양 소노 대 울산 현대모비",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '고양 소노 대 울산 현대모비스' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "오픈ai",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 1000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '오픈ai' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "창원 lg 대 대구 한국가스",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '창원 lg 대 대구 한국가스공사' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "마라톤",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '마라톤' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "예금보험",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '예금보험' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t7",
-   "title": "금오산케이블카",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 1000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '금오산케이블카' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-25",
-   "days": 1,
-   "cooling": true
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-27T05:58:50.374Z",
+   "mode": "rule",
+   "topics": 9,
+   "ok": [
+    "dc",
+    "google"
+   ]
+  },
   {
    "at": "2026-12-26T22:01:28.309Z",
    "mode": "rule",
@@ -1050,15 +1059,6 @@
   },
   {
    "at": "2026-12-08T18:46:01.869Z",
-   "mode": "rule",
-   "topics": 9,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-12-08T02:17:44.750Z",
    "mode": "rule",
    "topics": 9,
    "ok": [
