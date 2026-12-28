@@ -1,6 +1,6 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-27T22:27:16.611Z",
+ "updatedAt": "2026-12-28T06:55:32.793Z",
  "mode": "rule",
  "sources": {
   "dc": {
@@ -10,8 +10,8 @@
   },
   "google": {
    "ok": true,
-   "used": 10,
-   "note": "10개 중 10개 사용"
+   "used": 8,
+   "note": "10개 중 8개 사용"
   },
   "youtube": {
    "ok": false,
@@ -33,15 +33,15 @@
  "topics": [
   {
    "id": "t1",
-   "title": "소득세",
+   "title": "기술",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
+   "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '소득세' 검색이 많이 늘었대요 🔎"
+    "요즘 '기술' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28",
@@ -49,15 +49,15 @@
   },
   {
    "id": "t2",
-   "title": "김다현",
+   "title": "리그 오브 레전드",
    "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
+   "summary": "구글 인기 검색어 (검색 5000+)",
    "sources": [
     "google"
    ],
    "heat": 3,
    "lines": [
-    "요즘 '김다현' 검색이 많이 늘었대요 🔎"
+    "요즘 '리그 오브 레전드' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28",
@@ -65,7 +65,7 @@
   },
   {
    "id": "t3",
-   "title": "신인감독 김연경",
+   "title": "시장",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
@@ -73,7 +73,7 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 '신인감독 김연경' 검색이 많이 늘었대요 🔎"
+    "요즘 '시장' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28",
@@ -81,39 +81,7 @@
   },
   {
    "id": "t4",
-   "title": "คริสตัลพาเลซ พบ",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 'คริสตัลพาเลซ พบ อาร์เซนอล' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "days": 1
-  },
-  {
-   "id": "t5",
-   "title": "박서진",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 1000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 '박서진' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "days": 1
-  },
-  {
-   "id": "t6",
-   "title": "thứ hạng của ma",
+   "title": "김소영",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
@@ -121,31 +89,15 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 'thứ hạng của man utd gặp nottingham forest' 검색이 많이 늘었대요 🔎"
+    "요즘 '김소영' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28",
    "days": 1
   },
   {
-   "id": "t7",
-   "title": "ลำดับของ แมนยู",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 1000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 3,
-   "lines": [
-    "요즘 'ลำดับของ แมนยู พบ ฟอเรสต์' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "days": 1
-  },
-  {
-   "id": "t8",
-   "title": "palace vs arsen",
+   "id": "t5",
+   "title": "hj중공업",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 200+)",
    "sources": [
@@ -153,7 +105,55 @@
    ],
    "heat": 3,
    "lines": [
-    "요즘 'palace vs arsenal' 검색이 많이 늘었대요 🔎"
+    "요즘 'hj중공업' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "t6",
+   "title": "골든스테이트 워리어스 대 미",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '골든스테이트 워리어스 대 미네소타 팀버울브스' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "t7",
+   "title": "영재학교",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '영재학교' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1
+  },
+  {
+   "id": "t8",
+   "title": "전국삼성전자노동조합",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '전국삼성전자노동조합' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28",
@@ -179,13 +179,149 @@
   },
   {
    "id": "t1",
-   "title": "제조업",
+   "title": "소득세",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 100+)",
    "sources": [
     "google"
    ],
    "heat": 2,
+   "lines": [
+    "요즘 '소득세' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t2",
+   "title": "김다현",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '김다현' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t3",
+   "title": "신인감독 김연경",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '신인감독 김연경' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t4",
+   "title": "คริสตัลพาเลซ พบ",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'คริสตัลพาเลซ พบ อาร์เซนอล' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t5",
+   "title": "박서진",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 '박서진' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t6",
+   "title": "thứ hạng của ma",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'thứ hạng của man utd gặp nottingham forest' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t7",
+   "title": "ลำดับของ แมนยู",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'ลำดับของ แมนยู พบ ฟอเรสต์' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t8",
+   "title": "palace vs arsen",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
+    "요즘 'palace vs arsenal' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "days": 1,
+   "cooling": true
+  },
+  {
+   "id": "t1",
+   "title": "제조업",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 100+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 1,
    "lines": [
     "요즘 '제조업' 검색이 많이 늘었대요 🔎"
    ],
@@ -202,7 +338,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '패트릭 위즈덤' 검색이 많이 늘었대요 🔎"
    ],
@@ -219,7 +355,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '회장' 검색이 많이 늘었대요 🔎"
    ],
@@ -236,7 +372,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'weather tomorrow' 검색이 많이 늘었대요 🔎"
    ],
@@ -253,7 +389,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '전주시' 검색이 많이 늘었대요 🔎"
    ],
@@ -270,7 +406,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'persib bandung vs psim' 검색이 많이 늘었대요 🔎"
    ],
@@ -287,7 +423,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '김설현' 검색이 많이 늘었대요 🔎"
    ],
@@ -304,7 +440,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '보안' 검색이 많이 늘었대요 🔎"
    ],
@@ -567,145 +703,18 @@
    "lastSeen": "2026-12-27",
    "days": 1,
    "cooling": true
-  },
-  {
-   "id": "t8",
-   "title": "엄지성",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '엄지성' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "로또1256",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '로또1256' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "면세점",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '면세점' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "aston villa vs",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 'aston villa vs leeds' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "사고",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '사고' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "한갱",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '한갱' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "애스턴 빌라 대 리즈 유나이",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 2000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '애스턴 빌라 대 리즈 유나이티드' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t8",
-   "title": "천궁",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '천궁' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-26",
-   "days": 1,
-   "cooling": true
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-28T06:55:32.793Z",
+   "mode": "rule",
+   "topics": 9,
+   "ok": [
+    "dc",
+    "google"
+   ]
+  },
   {
    "at": "2026-12-27T22:27:16.611Z",
    "mode": "rule",
@@ -1050,15 +1059,6 @@
   },
   {
    "at": "2026-12-10T23:04:38.189Z",
-   "mode": "rule",
-   "topics": 9,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-12-10T03:19:02.918Z",
    "mode": "rule",
    "topics": 9,
    "ok": [
