@@ -1,6 +1,6 @@
 {
  "_note": "tools/learn-trends.mjs 가 만든 파일. 3D NPC 대사·AI 요정(get_trends)이 씁니다. 원문 글 제목은 저장하지 않고 AI가 요약한 주제만 담습니다.",
- "updatedAt": "2026-12-31T06:47:54.131Z",
+ "updatedAt": "2026-12-31T19:58:26.461Z",
  "mode": "rule",
  "sources": {
   "dc": {
@@ -10,8 +10,8 @@
   },
   "google": {
    "ok": true,
-   "used": 9,
-   "note": "10개 중 9개 사용"
+   "used": 10,
+   "note": "10개 중 10개 사용"
   },
   "youtube": {
    "ok": false,
@@ -33,7 +33,119 @@
  "topics": [
   {
    "id": "t1",
-   "title": "지예은",
+   "title": "new year's day",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 'new year's day' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01",
+   "days": 1
+  },
+  {
+   "id": "t2",
+   "title": "새해 첫날",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '새해 첫날' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01",
+   "days": 1
+  },
+  {
+   "id": "t3",
+   "title": "주가",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 2000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '주가' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01",
+   "days": 1
+  },
+  {
+   "id": "t4",
+   "title": "멜론",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '멜론' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01",
+   "days": 1
+  },
+  {
+   "id": "t5",
+   "title": "이상미",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '이상미' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01",
+   "days": 1
+  },
+  {
+   "id": "t6",
+   "title": "이찬원",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 200+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '이찬원' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01",
+   "days": 1
+  },
+  {
+   "id": "t7",
+   "title": "디스패치",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 1000+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 3,
+   "lines": [
+    "요즘 '디스패치' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01",
+   "days": 1
+  },
+  {
+   "id": "t8",
+   "title": "오늘",
    "category": "trend",
    "summary": "구글 인기 검색어 (검색 500+)",
    "sources": [
@@ -41,11 +153,28 @@
    ],
    "heat": 3,
    "lines": [
+    "요즘 '오늘' 검색이 많이 늘었대요 🔎"
+   ],
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01",
+   "days": 1
+  },
+  {
+   "id": "t1",
+   "title": "지예은",
+   "category": "trend",
+   "summary": "구글 인기 검색어 (검색 500+)",
+   "sources": [
+    "google"
+   ],
+   "heat": 2,
+   "lines": [
     "요즘 '지예은' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-31",
    "lastSeen": "2026-12-31",
-   "days": 1
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t2",
@@ -55,13 +184,14 @@
    "sources": [
     "google"
    ],
-   "heat": 3,
+   "heat": 2,
    "lines": [
     "요즘 '천대엽' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-31",
    "lastSeen": "2026-12-31",
-   "days": 1
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t3",
@@ -71,13 +201,14 @@
    "sources": [
     "google"
    ],
-   "heat": 3,
+   "heat": 2,
    "lines": [
     "요즘 '박용진' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-31",
    "lastSeen": "2026-12-31",
-   "days": 1
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t4",
@@ -87,13 +218,14 @@
    "sources": [
     "google"
    ],
-   "heat": 3,
+   "heat": 2,
    "lines": [
     "요즘 '이서진' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-31",
    "lastSeen": "2026-12-31",
-   "days": 1
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t5",
@@ -103,13 +235,14 @@
    "sources": [
     "google"
    ],
-   "heat": 3,
+   "heat": 2,
    "lines": [
     "요즘 'енпф' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-31",
    "lastSeen": "2026-12-31",
-   "days": 1
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t6",
@@ -119,13 +252,14 @@
    "sources": [
     "google"
    ],
-   "heat": 3,
+   "heat": 2,
    "lines": [
     "요즘 '골프장' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-31",
    "lastSeen": "2026-12-31",
-   "days": 1
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t7",
@@ -135,13 +269,14 @@
    "sources": [
     "google"
    ],
-   "heat": 3,
+   "heat": 2,
    "lines": [
     "요즘 '삼성 갤럭시 z 시리즈' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-31",
    "lastSeen": "2026-12-31",
-   "days": 1
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t8",
@@ -151,13 +286,14 @@
    "sources": [
     "google"
    ],
-   "heat": 3,
+   "heat": 2,
    "lines": [
     "요즘 't1' 검색이 많이 늘었대요 🔎"
    ],
    "firstSeen": "2026-12-31",
    "lastSeen": "2026-12-31",
-   "days": 1
+   "days": 1,
+   "cooling": true
   },
   {
    "id": "t1",
@@ -167,7 +303,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 'new year's eve' 검색이 많이 늘었대요 🔎"
    ],
@@ -184,7 +320,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '새해 전야' 검색이 많이 늘었대요 🔎"
    ],
@@ -201,7 +337,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '사찰' 검색이 많이 늘었대요 🔎"
    ],
@@ -218,7 +354,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '올리브영' 검색이 많이 늘었대요 🔎"
    ],
@@ -235,7 +371,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '시그널' 검색이 많이 늘었대요 🔎"
    ],
@@ -252,7 +388,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '문상민' 검색이 많이 늘었대요 🔎"
    ],
@@ -269,7 +405,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '한양증권' 검색이 많이 늘었대요 🔎"
    ],
@@ -286,7 +422,7 @@
    "sources": [
     "google"
    ],
-   "heat": 2,
+   "heat": 1,
    "lines": [
     "요즘 '고독사' 검색이 많이 늘었대요 🔎"
    ],
@@ -566,147 +702,17 @@
    "lastSeen": "2026-12-30",
    "days": 1,
    "cooling": true
-  },
-  {
-   "id": "t9",
-   "title": "취업 커뮤니티 화제",
-   "category": "job",
-   "summary": "자주 나온 단어: AI, 중소기업, 개발자, 채용, 공무원",
-   "sources": [
-    "dc"
-   ],
-   "heat": 1,
-   "lines": [
-    "취업 커뮤니티에서 요즘 'AI' 얘기가 많아요.",
-    "취업 커뮤니티에서 요즘 '중소기업' 얘기가 많아요.",
-    "취업 커뮤니티에서 요즘 '개발자' 얘기가 많아요."
-   ],
-   "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-30",
-   "days": 55,
-   "cooling": true
-  },
-  {
-   "id": "t1",
-   "title": "두산 베어스",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '두산 베어스' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t2",
-   "title": "가덕도신공항",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 500+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '가덕도신공항' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t3",
-   "title": "엔화",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '엔화' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t4",
-   "title": "임창정",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '임창정' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t5",
-   "title": "사랑이 온다",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 1000+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '사랑이 온다' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t6",
-   "title": "풍자",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 200+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '풍자' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "days": 1,
-   "cooling": true
-  },
-  {
-   "id": "t7",
-   "title": "아이파크몰 용산점",
-   "category": "trend",
-   "summary": "구글 인기 검색어 (검색 100+)",
-   "sources": [
-    "google"
-   ],
-   "heat": 1,
-   "lines": [
-    "요즘 '아이파크몰 용산점' 검색이 많이 늘었대요 🔎"
-   ],
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "days": 1,
-   "cooling": true
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-31T19:58:26.461Z",
+   "mode": "rule",
+   "topics": 8,
+   "ok": [
+    "google"
+   ]
+  },
   {
    "at": "2026-12-31T06:47:54.131Z",
    "mode": "rule",
@@ -1048,15 +1054,6 @@
   },
   {
    "at": "2026-12-16T08:41:51.314Z",
-   "mode": "rule",
-   "topics": 9,
-   "ok": [
-    "dc",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-12-15T14:08:41.088Z",
    "mode": "rule",
    "topics": 9,
    "ok": [
